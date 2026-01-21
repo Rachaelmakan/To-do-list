@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<head>
+    <style>
+        label{
+            font-weight: 600;
+            font-size: 25px;
+
+        }
+        .checkbox{
+            width: 30px;
+            height :30px;
+            cursor: pointer;
+            accent-color: #667ee6;
+
+        }
+        body{
+           /* background-color: aquamarine;*/
+            font-style: italic;
+            font-size: medium;
+            text-align: center;
+            
+        }
+        .fieldset{
+            padding:50px ;
+           /* background-color: rgb(105, 172, 58);*/
+            border: 2px solid #201c1e;
+            border-radius: 20px;
+            width: 500;
+            /*
+            background-image: url('https://www.allrecipes.com/thmb/5JVfA7MxfTUPfRerQMdF-nGKsLY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/25473-the-perfect-basic-burger-DDMFS-4x3-56eaba3833fd4a26a82755bcd0be0c54.jpg');
+            */
+            
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .description 
+        {
+            width: 300px;
+            height: 100px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            font-size: 14px;
+            resize: vertical; /* Allow vertical resizing only */
+        }
+
+        #header2{
+            font-weight: bold;
+            color: rgb(210, 120, 9);
+        }
+       
+        .sub{
+            width: 100px;
+            height: 30px;
+            color: #667ee6;
+            border-radius:10px ;
+            font-weight: bold;
+            font-size:20px ;
+        }
+
+    </style>
+
+<!--link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.css"> -->
+
+    </head>
+    <body>
+
+       <!-- <h1><i></i>FORTH HTML</i></h1>-->
+        <fieldset class="fieldset">
+        
+
+
+
+                
+<p style="font-size: 30px;" id="header2"><i> <em>To Do List</i></em></p>
+<hr>
+
+<form>
+    <label>Name of the user</label><br>
+   <input type="text" name="usename" placeholder="Enter your name" required />
+   <br><br>
+
+   <label>Name of the task</label><br>
+    <select>
+        <option disabled>Choose the task</option>
+        <option value="task1">Task 1</option>
+        <option value="task2">Task 2</option>
+        <option value="task3">Task 3</option>
+        <option value="task2">Task 4</option>
+        <option value="task3">Task 5</option>
+        
+
+    </select>
+<!--
+    <label>task name</label><br>
+    <input type="task" name="task" placeholder="Add task "required>
+    <br></br>
+-->
+<br><br>
+
+<label>Due Date</label><br>
+<input type="date" name="Due date" placeholder="Due date" required>
+<br></br>
+
+<div>
+<label>Priority</label><br>
+<!--
+<input type="checkbox" class="checkbox" name="highpriority" value="High priority"required>High
+-->
+High<input type="radio" name="priority" value="high" required>
+Medium<input type="radio" name="priority" value="medium" />
+low<input type="radio"  name="priority" value="low"/>
+</div>
+<br></br>
+
+<label>Description</label><br>
+<textarea class="description">
+
+</textarea
+<br></br>
+
+<label>Status</label><br>
+<input type="text" name="Status" placeholder="Add status"required>
+<br></br>
+
+<label>notes</label><br>
+<input type="text" name="notes" placeholder="Add notes"required>
+<br></br>
+
+<label>Reminder</label><br>
+<input type="date" name="Reminder" placeholder="Date Reminder"required>
+<br></br>
+
+<label>Category</label><br>
+<input type="category" name="category" placeholder="Add category" required>
+<br></br>
+
+<label>document to be attached</label><br>
+<input type="file" name="file" required />  
+<br></br>
+
+<label>range</label><br>
+<input type="range" name="range" min="1" max="10" /> <br></br>
+
+<label>term and conditions</label><br>
+<input type="checkbox" name="rules" value="rules"/> I have agree to terms and conditions
+<br>
+<input type="checkbox" name="done" value="done"/> I have completed the task as required
+<br><br>
+<input type="submit" value="SUBMIT" class="sub">
+      
+
+<!--
+<label>Choose Course</label><br>
+<select name="course" id="course">
+    <option value="BCOM">Bachelor of Commerce</option>
+    <option value="BIT">Business Information Technology</option>
+    <option value="BBIT">Bachelor of Business Information Technology</option>
+    <option value="BBA">Bachelor of Business Administration</option>
+    <option value="MBA">Master of Business Administration</option>
+    <option value="MSc.IT">Master of Science in Information Technology</optio>
+    <option value="stat">Degree in statistics</option>
+    <option value="BML">Bachelor in management and leadership</option>
+
+    <label>choose institution</label><br>
+    <select name="institution" id="institution">
+    <option value="MUA">MANAGEMENT UNIVERSITY OF AFRICA</option>
+    <option value="KU">KENYATTA UNIVERSITY</option>
+    </select>
+-->
+
+
+
+
+
+
+</form>
+<footer>
+            <p>© 2026 FORTH HTML. All rights reserved.</p>
+    
+        </footer>
+    </body>
+</fieldset>
+</head>
+</html>
